@@ -1,15 +1,15 @@
 {
  "coinmetrics": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
+  "last_observation": "2026-12-03",
   "rows_added": 7,
   "overlap_days_checked": 15,
   "revisions": []
  },
  "treasury": {
   "source": "US Treasury, daily par yield curve rates",
-  "last_observation": "2026-11-25",
-  "rows_added": 4
+  "last_observation": "2026-12-03",
+  "rows_added": 5
  },
  "market": {
   "source": "Kenneth R. French data library, Fama/French 3 factors (Mkt-RF plus RF)",
@@ -20,10 +20,10 @@
  },
  "developed_markets": {
   "source": "Kenneth R. French data library, Fama/French developed 3 factors (Mkt-RF plus RF)",
-  "last_observation": "2026-09",
-  "rows_added": 0,
+  "last_observation": "2026-10",
+  "rows_added": 1,
   "revisions": [],
-  "note": "This file was created using the 202609 Bloomberg database."
+  "note": "This file was created using the 202610 Bloomberg database."
  },
  "us_small_caps": {
   "source": "Kenneth R. French data library, portfolios formed on size, Lo 30, value-weighted",
@@ -34,39 +34,39 @@
  },
  "implied_equity_premium": {
   "source": "Aswath Damodaran, implied equity risk premium by month (NYU Stern)",
-  "last_observation": "2026-11",
-  "rows_added": 0,
+  "last_observation": "2026-12",
+  "rows_added": 1,
   "revisions": []
  },
  "coinmetrics_eth": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
-  "rows_added": 2,
+  "last_observation": "2026-12-03",
+  "rows_added": 7,
   "revisions": []
  },
  "coinmetrics_bnb": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
-  "rows_added": 2,
+  "last_observation": "2026-12-03",
+  "rows_added": 7,
   "revisions": []
  },
  "coinmetrics_sol": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
-  "rows_added": 2,
+  "last_observation": "2026-12-03",
+  "rows_added": 7,
   "revisions": []
  },
  "coinmetrics_trx": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
-  "rows_added": 2,
+  "last_observation": "2026-12-03",
+  "rows_added": 7,
   "revisions": []
  },
  "coinmetrics_paxg": {
   "source": "Coin Metrics Community API",
-  "last_observation": "2026-11-26",
-  "rows_added": 2,
+  "last_observation": "2026-12-03",
+  "rows_added": 7,
   "revisions": []
  },
- "retrieved": "2026-11-27"
+ "retrieved": "2026-12-04"
 }
